@@ -1,0 +1,44 @@
+# === SO / Editor ===
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+*.swp
+*.swo
+
+# === IntelliJ IDEA ===
+.idea/
+*.iml
+out/
+
+# (opcional) se quiser manter apenas code style compartilhado, remova o ignore de .idea
+# e ignore seletivamente:
+# .idea/*
+# !.idea/codeStyles/
+# !.idea/codeStyles/Project.xml
+
+# === Maven ===
+target/
+dependency-reduced-pom.xml
+release.properties
+# logs e temporários
+*.log
+*.tmp
+
+# === Maven Wrapper (MANTER o wrapper no repo!) ===
+# NÃO ignore:
+# .mvn/wrapper/maven-wrapper.jar
+# mvnw
+# mvnw.cmd
+
+# === Testes / Ferramentas ===
+.jqwik-database
+# JaCoCo reports
+jacoco.exec
+target/site/
+# Surefire/Failsafe
+target/surefire-reports/
+target/failsafe-reports/
+
+# === VS Code (se usar) ===
+.vscode/
